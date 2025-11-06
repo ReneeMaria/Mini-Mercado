@@ -1,16 +1,16 @@
 <template>
   <div id="app" class="font-sans p-5 bg-gray-100 flex flex-col gap-5">
 
-    <!-- Mensagem de boas-vindas -->
+    
     <div v-if="showWelcomeMessage" class="text-center bg-green-600 text-white p-3 rounded-lg shadow-md mb-1 font-semibold transition-opacity duration-1000 opacity-100">
       <h2 class="text-xl mb-1">Seja bem-vindo ao Mini Mercado de Frutas!</h2>
       <p class="text-lg">Compre frutas sem precisar sair de casa, com apenas um clique!</p>
     </div>
 
-    <!-- Catalogo de frutas -->
+    
     <FruitCatalog @add-to-cart="addToCart" class="bg-white p-4 rounded-lg shadow-md mb-8" />
 
-    <!-- Carrinho de compras -->
+  
     <ShoppingCart
       :cart="cart"
       @remove-from-cart="removeFromCart"
@@ -19,7 +19,7 @@
       class="bg-white p-4 rounded-lg shadow-md mb-8"
     />
 
-    <!-- Se o carrinho estiver vazio -->
+    
     <div v-if="cart.length === 0" class="text-center bg-gray-200 p-5 rounded-lg shadow-md flex flex-col items-center">
       <h3 class="text-2xl font-bold mb-2">Tem alguma reclamação ou dúvida?</h3>
       <p class="text-lg mb-2">Entre em contato com o fornecedor!</p>
@@ -32,7 +32,7 @@
       </p>
     </div>
 
-    <!-- Checkout -->
+    
     <OrderCheckout
       v-if="showCheckout"
       :cart="cart"
