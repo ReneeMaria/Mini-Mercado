@@ -42,8 +42,9 @@ O objetivo é simular uma experiência de compra online de frutas, incluindo cat
 1. Clone o repositório e acesse a pasta do frontend:
 
 ```bash
-git clone https://github.com/seu-usuario/mini-mercado.git
-cd mini-mercado/frontend
+git clone https://github.com/ReneeMaria/Mini-Mercado.git
+cd Mini-Mercado
+
 
 # 2. Instale as dependências
 npm install
